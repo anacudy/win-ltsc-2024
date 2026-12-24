@@ -1,0 +1,12 @@
+https://archive.org/download/zh-cn_windows_11_enterprise_ltsc_2024_x64_dvd_cff9cd2d/zh-cn_windows_11_enterprise_ltsc_2024_x64_dvd_cff9cd2d.iso
+  out=ltsc.iso
+  checksum=sha-1=ab7cd740e6cd495a69e3a90fcd7fb56ba0c5c62e
+
+# Windows ADK 10.1.26100.9457 (September 2026)
+https://go.microsoft.com/fwlink/?linkid=2289980
+  out=adksetup.exe
+  checksum=sha-1=f8eb6a9c155b2bc93d460f29e9bcbb8f1e1a2683
+
+https://wimlib.net/downloads/wimlib-1.14.5-windows-x86_64-bin.zip
+  out=wimlib.zip
+  checksum=sha-1=796543d8fb1d20888d1bf3925ca439f8038a184c
